@@ -1,0 +1,90 @@
+# Hardware Code Requirements
+# ===========================
+# Core dependencies for Team SahYatri's Hardware Code
+
+# Web Framework
+flask==2.3.3
+werkzeug==2.3.7
+
+# Computer Vision & Image Processing
+opencv-python==4.8.1.78
+pillow==10.0.1
+numpy==1.24.3
+
+# HTTP Requests
+requests==2.31.0
+urllib3==2.0.7
+
+# Date and Time utilities
+python-dateutil==2.8.2
+
+# System utilities
+psutil==5.9.6
+
+# JSON handling (built-in, but listing for completeness)
+# json (built-in Python module)
+
+# Threading and multiprocessing (built-in)
+# threading (built-in Python module)
+# multiprocessing (built-in Python module)
+
+# Operating System interface (built-in)
+# os (built-in Python module)
+# time (built-in Python module)
+# datetime (built-in Python module)
+
+# Optional: Enhanced logging
+loguru==0.7.2
+
+# Optional: Configuration management
+python-dotenv==1.0.0
+
+# Optional: Performance monitoring
+memory-profiler==0.61.0
+
+# Hardware-specific packages (Raspberry Pi)
+# ==========================================
+# Uncomment these if running on Raspberry Pi
+
+# RPi.GPIO==0.7.1
+# picamera==1.13
+# gpiozero==1.6.2
+
+# For hardware sensors (if needed)
+# adafruit-circuitpython-dht==3.7.9
+# board==1.0
+# digitalio==3.3.4
+
+# Development and Testing
+# =======================
+pytest==7.4.3
+pytest-cov==4.1.0
+
+# Code quality
+flake8==6.1.0
+black==23.11.0
+
+# Documentation
+sphinx==7.1.2
+
+# Version pinning for stability
+# =============================
+# All versions are pinned to ensure consistent deployment
+# Update versions carefully after testing
+
+# Compatibility Notes:
+# - opencv-python 4.8.1.78 is stable with Python 3.8+
+# - numpy 1.24.3 works well with opencv-python
+# - flask 2.3.3 is LTS version
+# - requests 2.31.0 has security updates
+
+# Installation Instructions:
+# pip install -r requirements.txt
+
+# For development environment:
+# pip install -r requirements.txt pytest flake8 black
+
+# For Raspberry Pi:
+# 1. Update system: sudo apt update && sudo apt upgrade
+# 2. Install system dependencies: sudo apt install python3-opencv python3-numpy
+# 3. Install Python packages: pip install -r requirements.txt
